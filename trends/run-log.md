@@ -1130,3 +1130,30 @@
 - selection: freshness gate (blog <=24h, news <=12h), 3-day cross-run suppression parsed from recent reports, youngest-first fallback; reports list this run's picks only
 - Google Trends: SKIPPED (pytrends broken in env: urllib3 method_whitelist incompatibility; direct API 429 from this IP)
 - reddit.com JSON: 403 from here; used Arctic Shift public API
+
+## Run 2026-12-24T07:01:25+00:00 (200s) — niches: health, news, finance, history
+- decoded: health=0 blog + 5 videos, news=0 blog + 5 videos, finance=0 blog + 5 videos, history=0 blog + 5 videos
+- reports: /home/runner/work/viraldesk/viraldesk/trends/reports/health-20261224-0658.md, /home/runner/work/viraldesk/viraldesk/trends/reports/news-20261224-0658.md, /home/runner/work/viraldesk/viraldesk/trends/reports/finance-20261224-0658.md, /home/runner/work/viraldesk/viraldesk/trends/reports/history-20261224-0658.md
+- sources:
+  - reddit(arctic): 14 calls, 0 items, 14 failed
+  - youtube: 12 calls, 120 items, 0 failed
+  - video_validate: 20 calls, 20 items, 0 failed
+- failures (degraded gracefully):
+  - reddit(arctic): r/Health: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/loseit: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/nutrition: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/AskDocs: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/worldnews: Exceeded 30 redirects.
+  - reddit(arctic): r/news: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/pakistan: Exceeded 30 redirects.
+  - reddit(arctic): r/personalfinance: Exceeded 30 redirects.
+  - reddit(arctic): r/CryptoCurrency: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/stocks: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+  - reddit(arctic): r/Bitcoin: Exceeded 30 redirects.
+  - reddit(arctic): r/history: Exceeded 30 redirects.
+  - reddit(arctic): r/AskHistorians: Exceeded 30 redirects.
+  - reddit(arctic): r/historymemes: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se
+- scoring (rebalanced 2026-11-01): Reddit = velocity(0-40) + engagement(0-30) + freshness(0-30, 72h decay); YouTube = views-per-day velocity(0-50) + engagement(0-20) + freshness(0-30, 14d decay)
+- selection: freshness gate (blog <=24h, news <=12h), 3-day cross-run suppression parsed from recent reports, youngest-first fallback; reports list this run's picks only
+- Google Trends: SKIPPED (pytrends broken in env: urllib3 method_whitelist incompatibility; direct API 429 from this IP)
+- reddit.com JSON: 403 from here; used Arctic Shift public API
